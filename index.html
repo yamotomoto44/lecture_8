@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Практика</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        Це <strong>position: fixed</strong>. Завжди вгорі екрану.
+    </header>
+
+    <nav class="sticky-nav">
+        Це <strong>position: sticky</strong>. "Прилипає" при прокрутці.
+    </nav>
+
+    <h1>Практика з CSS</h1>
+
+    <section>
+        <h2>Крок 2: Блокові (div) та Інлайнові (span)</h2>
+        <div class="block-example">
+            Я <strong>&lt;div&gt;</strong> (блоковий елемент). Я займаю всю доступну ширину.
+        </div>
+        <p>
+            Цей текст містить <span class="inline-example"><strong>&lt;span&gt;</strong> (інлайновий елемент)</span>,
+            який є частиною рядка і не створює переносів.
+        </p>
+    </section>
+
+    <section>
+        <h2>Крок 4: Властивість 'display'</h2>
+        <p>Використовуємо 'display: flex':</p>
+        <div class="flex-container">
+            <div class="flex-item">Елемент 1</div>
+            <div class="flex-item">Елемент 2</div>
+            <div class="flex-item">Елемент 3</div>
+        </div>
+        <p>Робимо інлайновий 'span' блоковим:</p>
+        <span class="inline-to-block">Я 'span', але з 'display: block'</span>
+    </section>
+
+    <section>
+        <h2>Крок 4: Властивість 'box-sizing'</h2>
+        <div class="box box-content">
+            Я <strong>content-box</strong> (за замовчуванням). Моя ширина 100px + 20px padding + 10px border = 130px.
+        </div>
+        <div class="box box-border">
+            Я <strong>border-box</strong>. Моя загальна ширина рівно 100px (padding і border включені всередину).
+        </div>
+    </section>
+
+    <section class="clearfix">
+        <h2>Крок 5: 'float' та 'clear'</h2>
+        <img src="https://via.placeholder.com/100" alt="placeholder" class="float-left">
+        <p>Цей текст обтікає зображення, яке має <strong>float: left</strong>. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+        <div class="clear-fix"></div>
+        <p>Цей параграф починається *після* очищення (<strong>clear: both</strong>), тому він не обтікає зображення.</p>
+    </section>
+
+    <section>
+        <h2>Крок 6: 'overflow'</h2>
+        <div class="overflow-box">
+            Цей блок має фіксовану висоту (100px). Вмісту тут набагато більше, ніж може поміститися, тому з'являється прокрутка (<strong>overflow: auto</strong>). Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum. Donec in efficitur leo. Proin nec justo eget felis facilisis fermentum. Aliquam porttitor mauris sit amet orci. Aenean dignissim pellentesque felis.
+        </div>
+    </section>
+
+    <section>
+        <h2>Крок 7: 'position' (relative/absolute)</h2>
+        <div class="relative-container">
+            Я <strong>relative</strong> контейнер.
+            <div class="absolute-child">
+                Я <strong>absolute</strong> дочірній елемент. Я позиціонуюся відносно мого 'relative' батька.
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

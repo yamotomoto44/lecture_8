@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест Reset.css</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css">
+</head>
+<body>
+
+    <h1>Заголовок H1</h1>
+    <p>
+        Це параграф. Reset.css "скидає" (видаляє) абсолютно всі стилі
+        браузера. 'h1' і 'p' тепер виглядають однаково,
+        у них немає відступів (margin/padding), і вони мають
+        однаковий розмір шрифту.
+    </p>
+    <ul>
+        <li>Пункт 1</li>
+        <li>Пункт 2</li>
+    </ul>
+
+    <p style="margin-top: 30px; border-top: 1px solid black; padding-top: 10px;">
+        <strong>Мій опис експерименту:</strong>
+        На цій сторінці з **reset.css** весь текст виглядає однаково.
+        Заголовок `<h1>` не відрізняється від параграфа `<p>`.
+        Маркери списку `<ul>` зникли. Усі елементи "злиплися",
+        оскільки всі зовнішні (margin) та внутрішні (padding) відступи видалені.
+        Це "чистий аркуш" для CSS.
+    </p>
+
+</body>
+</html>

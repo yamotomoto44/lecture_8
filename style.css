@@ -1,0 +1,136 @@
+/* Додаємо трохи відступів, щоб sticky/fixed елементи не перекривали контент */
+body {
+    padding-top: 60px; /* Для fixed-header */
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    /* Потрібно для демонстрації sticky */
+    height: 200vh; /* Робимо сторінку довгою, щоб можна було скролити */
+}
+
+section {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin: 20px;
+    background-color: #f9f9f9;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+/* --- Крок 2: Блокові та Інлайнові --- */
+.block-example {
+    background-color: #e0f7fa;
+    border: 1px solid #00796b;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.inline-example {
+    background-color: #fff9c4;
+    border: 1px solid #fbc02d;
+    padding: 3px;
+}
+
+/* --- Крок 4: Властивість 'display' --- */
+.flex-container {
+    display: flex; /* Вмикає Flexbox */
+    justify-content: space-between; /* Розподіляє елементи */
+    background-color: #eee;
+    padding: 10px;
+}
+
+.flex-item {
+    background-color: #b2dfdb;
+    padding: 10px;
+    border: 1px solid #00796b;
+}
+
+.inline-to-block {
+    display: block; /* Перетворює span на блоковий елемент */
+    background-color: #f8bbd0;
+    margin-top: 10px;
+    padding: 5px;
+}
+
+/* --- Крок 4: Властивість 'box-sizing' --- */
+.box {
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+    border: 5px solid #c2185b;
+    margin-bottom: 10px;
+    background-color: #fce4ec;
+    font-size: 12px;
+}
+
+.box-content {
+    /* (За замовчуванням) Загальна ширина = width + padding + border */
+    box-sizing: content-box; 
+}
+
+.box-border {
+    /* Загальна ширина = width (padding і border "всередині") */
+    box-sizing: border-box;
+}
+
+/* --- Крок 5: 'float' та 'clear' --- */
+.float-left {
+    float: left; /* Елемент "спливає" вліво */
+    margin-right: 15px; /* Відступ, щоб текст не прилипав */
+    margin-bottom: 5px;
+}
+
+.clear-fix {
+    clear: both; /* Очищує обтікання з обох боків */
+}
+
+/* --- Крок 6: 'overflow' --- */
+.overflow-box {
+    width: 90%;
+    height: 100px; /* Фіксована висота */
+    background-color: #f1f8e9;
+    border: 1px solid #689f38;
+    padding: 10px;
+    overflow: auto; /* Додає прокрутку, якщо вміст не влазить */
+    /* Спробуйте також: hidden (обрізає), scroll (завжди показує скролбари) */
+}
+
+/* --- Крок 7: Позиціонування --- */
+.fixed-header {
+    position: fixed; /* Фіксується відносно вікна браузера */
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #d32f2f;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    z-index: 100; /* Перекриває інші елементи */
+}
+
+.sticky-nav {
+    position: sticky; /* "Прилипає" при досягненні top: 50px */
+    top: 50px; /* Відступ від верху після "прилипання" (місце для fixed-header) */
+    background-color: #ffc107;
+    padding: 10px;
+    border-bottom: 2px solid #f57c00;
+    z-index: 50;
+}
+
+.relative-container {
+    position: relative; /* Встановлює "контекст" для absolute */
+    height: 150px;
+    background-color: #e3f2fd;
+    border: 1px solid #1976d2;
+    padding: 10px;
+}
+
+.absolute-child {
+    position: absolute; /* Позиціонується відносно .relative-container */
+    bottom: 10px;
+    right: 10px;
+    background-color: #1976d2;
+    color: white;
+    padding: 10px;
+}
